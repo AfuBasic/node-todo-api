@@ -16,3 +16,22 @@ export const registerUser = async (req: Request, res: Response) => {
     });
   }
 };
+
+export const getUser = async (req: Request, res: Response) => {
+  try {
+    const user = (req as any).user;
+
+    if (!user) {
+      throw new Error("User not found!");
+    }
+    res.status(201).json({
+      success: true,
+      data: { user: user },
+    });
+  } catch (error) {
+    res.status(401).json({
+      success: false,
+      message: "Unauthorized user",
+    });
+  }
+};

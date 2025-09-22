@@ -1,9 +1,6 @@
-[2025-09-21 15:33:07] error: Failed to create user: 
-Invalid `prisma.user.create()` invocation in
-/Library/WebServer/Documents/learning/node-mvc/src/models/UserModel.ts:15:36
-
-  12 
-  13 export const createUser: addUserFn = async (userData) => {
-  14   try {
-→ 15     const user = await prisma.user.create(
-Unique constraint failed on the fields: (`username`)
+[2025-09-22 11:17:07] error: Error: E_INVALID_LOGIN
+[2025-09-22 11:18:06] error: Error: pchstr must be a non-empty string
+[2025-09-22 11:19:32] error: Error: pchstr must be a non-empty string
+[2025-09-22 11:20:45] error: Error: pchstr must be a non-empty string
+[2025-09-22 11:36:26] error: Error: invalid signature
+[2025-09-22 11:39:57] error: Error: invalid signature
